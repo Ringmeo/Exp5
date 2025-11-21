@@ -8,5 +8,6 @@ int main() {
     cout << "5 - 3 = " << calc.subtract(5, 3) << endl;
     cout << "Calculator project is working!" << endl;
     cout << "Modified by team member 2" << endl;
+
     return 0;
 }
