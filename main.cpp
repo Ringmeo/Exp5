@@ -5,6 +5,7 @@ using namespace std;
 int main() {
     Calculator calc;
     cout << "5 + 3 = " << calc.add(5, 3) << endl;
-    cout << "Hello, Git!" << endl;
+    cout << "5 - 3 = " << calc.subtract(5, 3) << endl;
+    cout << "Calculator project is working!" << endl;
     return 0;
 }
